@@ -837,7 +837,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 48
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -5887,8 +5887,8 @@ TextureImporter:
       name: Interiors_free_48x48_226
       rect:
         serializedVersion: 2
-        x: 98
-        y: 824
+        x: 99
+        y: 825
         width: 191
         height: 185
       alignment: 0
