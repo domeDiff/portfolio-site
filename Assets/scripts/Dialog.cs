@@ -1,6 +1,7 @@
 using UnityEngine.UI;
 using TMPro;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class Dialog : MonoBehaviour
 {
@@ -11,6 +12,16 @@ public class Dialog : MonoBehaviour
     {
         panel[0].SetActive(true);
         title.text = "Resume";
+
+       
+    }
+
+    private void Update()
+    {
+        if (Keyboard.current.eKey.wasPressedThisFrame || Keyboard.current.escapeKey.wasPressedThisFrame)
+        {
+            panel[0].SetActive(false);
+        }
     }
 
 }
